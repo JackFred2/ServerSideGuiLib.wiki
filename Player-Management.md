@@ -93,7 +93,7 @@ public void open() {
 
 Now, if we run `/playerManagement`, we can see the players online, and select one to bring up a menu:
 
-![Initial menu, showing the selected player's head and a cancel button](../media/PlayerManagement1.png)
+[[media/PlayerManagement1.png|alt=9x1 Menu showing the selected player and a close button]]
 
 ## 3. Kick/Ban
 
@@ -200,7 +200,7 @@ a vanilla limitation).
 
 ## 5. Final Product
 
-![Final product, showing the selected player and options for kicking, banning and changing gamemode.](../media/PlayerManagement2.png)
+[[media/PlayerManagement2.png|alt=Final product, showing the selected player and options for kicking, banning and changing gamemode]]
 
 ```java
 public class PlayerManagementExample implements ModInitializer {
