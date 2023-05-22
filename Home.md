@@ -6,7 +6,13 @@ todo
 
 ## Getting Started
 
-* [Concepts](Concepts)
-* [Input Types](Inputs)
+* [Concepts](Concepts.md)
+* [Input Types](Inputs.md)
 
 ## Worked Examples
+
+Here you will find a series of worked examples of using SSGL to create usable GUIs.
+
+* [Making a player management menu](Examples/Player Management.md)
+* [Making a loot table 'loot box'](Examples/Loot Box.md)
+* [Making an enchantment editor](Examples/Enchantment Editor.md)
