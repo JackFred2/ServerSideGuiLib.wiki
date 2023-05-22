@@ -30,7 +30,7 @@ you were dropping an item).
 ## Input
 
 Inputs are records defining the type of input given to a slot. Usually, you use `instanceof` to check the type, and
-optionally pattern match any variables. For more information, check the [Inputs](Inputs.md) page.
+optionally pattern match any variables. For more information, check the [Inputs](https://github.com/JackFred2/ServerSideGuiLib/wiki/Inputs) page.
 
 ## Buttons
 
