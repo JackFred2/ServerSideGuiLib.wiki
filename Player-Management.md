@@ -28,7 +28,7 @@ public void onInitialize() {
     });
 }
 
-// In a seperate function, so we can return to the player list later
+// In a separate function, so we can return to the player list later
 public static void openPlayerSelector(ServerPlayer operator) {
     // create a list of options to show on the selection menu
     var options = new HashMap<Label, ServerPlayer>();
@@ -93,7 +93,7 @@ public void open() {
 
 Now, if we run `/playerManagement`, we can see the players online, and select one to bring up a menu:
 
-![img.png](../media/PlayerManagement1.png)
+![Initial menu, showing the selected player's head and a cancel button](../media/PlayerManagement1.png)
 
 ## 3. Kick/Ban
 
@@ -200,7 +200,7 @@ a vanilla limitation).
 
 ## 5. Final Product
 
-![img.png](../media/PlayerManagement2.png)
+![Final product, showing the selected player and options for kicking, banning and changing gamemode.](../media/PlayerManagement2.png)
 
 ```java
 public class PlayerManagementExample implements ModInitializer {
