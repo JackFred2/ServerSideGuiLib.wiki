@@ -9,13 +9,13 @@ todo
 
 ## Getting Started
 
-* [Concepts](Concepts.md)
-* [Input Types](Inputs.md)
+* [Concepts](https://github.com/JackFred2/ServerSideGuiLib/wiki/Concepts)
+* [Input Types](https://github.com/JackFred2/ServerSideGuiLib/wiki/Inputs)
 
 ## Worked Examples
 
 Here you will find a series of worked examples of using SSGL to create usable GUIs.
 
-* [Making a player management menu](Player-Management.md)
-* [Making a loot table 'loot box'](Loot-Box.md)
-* [Making an enchantment editor](Enchantment-Editor.md)
+* [Making a player management menu](https://github.com/JackFred2/ServerSideGuiLib/wiki/Player-Management)
+* [Making a loot table 'loot box'](https://github.com/JackFred2/ServerSideGuiLib/wiki/Loot-Box)
+* [Making an enchantment editor](https://github.com/JackFred2/ServerSideGuiLib/wiki/Enchantment-Editor)
