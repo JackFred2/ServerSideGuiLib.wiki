@@ -5,7 +5,7 @@ certain actions on them - kick, ban, or change their gamemode.
 
 ## 0. Add as a dependency
 
-See [Adding to your project via Gradle](../Home#adding-to-your-project-via-gradle)
+See [Adding to your project via Gradle](https://github.com/JackFred2/ServerSideGuiLib/wiki#adding-to-your-project-via-gradle)
 
 ## 1. The Command
 
