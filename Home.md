@@ -16,6 +16,6 @@ todo
 
 Here you will find a series of worked examples of using SSGL to create usable GUIs.
 
-* [Making a player management menu](Examples/Player Management.md)
-* [Making a loot table 'loot box'](Examples/Loot Box.md)
-* [Making an enchantment editor](Examples/Enchantment Editor.md)
+* [Making a player management menu](Player-Management.md)
+* [Making a loot table 'loot box'](Loot-Box.md)
+* [Making an enchantment editor](Enchantment-Editor.md)
