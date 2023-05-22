@@ -1,5 +1,8 @@
 ServerSideGuiLib is a Fabric library for creating rich menus on the server side. For a preview of some features, you can run `/ssgltest` in a development environment.
 
+Note: all documentation here is using the official Mojang mappings; if you're using Yarn then some Minecraft names
+will be different.
+
 ## Adding to your project via Gradle
 
 todo
